@@ -1,22 +1,11 @@
 {
-  "updated_at": "2026-11-29T03:13:32.228226+00:00",
+  "updated_at": "2026-11-29T10:16:33.467385+00:00",
   "mode": "dry_run",
   "open_trades": [],
-  "closed_trades_today": [
-    {
-      "pair": "ETH/KRW",
-      "profit_pct": -0.36,
-      "close_date": "2026-11-29 02:43:05.048000",
-      "exit_reason": "trailing_stop_loss"
-    }
-  ],
-  "total_profit_pct": -0.36,
+  "closed_trades_today": [],
+  "total_profit_pct": 0.0,
   "win_rate": 0.0,
-  "total_trades": 1,
-  "total_profit_krw": -207.0,
-  "best_trade_pct": -0.36,
-  "worst_trade_pct": -0.36,
-  "max_drawdown_krw": 207.0,
+  "total_trades": 0,
   "strategy_state": {
     "available": true,
     "heartbeat_at": "2026-11-29T03:13:02.398428+00:00",
