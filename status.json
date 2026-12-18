@@ -1,169 +1,49 @@
 {
-  "updated_at": "2026-12-17T22:35:57.712365+00:00",
+  "updated_at": "2026-12-18T01:32:07.766236+00:00",
   "mode": "dry_run",
   "open_trades": [],
   "closed_trades_today": [
     {
-      "pair": "BTC/KRW",
-      "profit_pct": 0.08,
-      "close_date": "2026-12-17 17:00:17.079000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "ETH/KRW",
-      "profit_pct": 0.51,
-      "close_date": "2026-12-17 16:53:23.189000",
-      "exit_reason": "roi"
-    },
-    {
       "pair": "XRP/KRW",
-      "profit_pct": 0.28,
-      "close_date": "2026-12-17 16:56:37.263000",
+      "profit_pct": -0.04,
+      "close_date": "2026-12-18 00:41:27.938000",
       "exit_reason": "trailing_stop_loss"
     },
     {
-      "pair": "AVAX/KRW",
-      "profit_pct": 0.0,
-      "close_date": "2026-12-17 16:39:10.121000",
-      "exit_reason": "exit_fusion_weak"
-    },
-    {
-      "pair": "SOL/KRW",
-      "profit_pct": 0.22,
-      "close_date": "2026-12-17 16:57:53.345000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "DOGE/KRW",
-      "profit_pct": 0.03,
-      "close_date": "2026-12-17 16:45:42.707000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "DOT/KRW",
+      "pair": "LINK/KRW",
       "profit_pct": 0.11,
-      "close_date": "2026-12-17 16:53:17.326000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "AVAX/KRW",
-      "profit_pct": -0.34,
-      "close_date": "2026-12-17 17:00:36.824000",
-      "exit_reason": "stop_loss"
-    },
-    {
-      "pair": "LINK/KRW",
-      "profit_pct": 0.79,
-      "close_date": "2026-12-17 17:08:05.423000",
-      "exit_reason": "roi"
-    },
-    {
-      "pair": "SHIB/KRW",
-      "profit_pct": 0.77,
-      "close_date": "2026-12-17 17:21:21.169000",
-      "exit_reason": "roi"
-    },
-    {
-      "pair": "ETH/KRW",
-      "profit_pct": -0.66,
-      "close_date": "2026-12-17 18:07:24.570000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "XRP/KRW",
-      "profit_pct": 0.05,
-      "close_date": "2026-12-17 18:11:22.472000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "SOL/KRW",
-      "profit_pct": -0.06,
-      "close_date": "2026-12-17 18:10:13.199000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "BTC/KRW",
-      "profit_pct": 0.15,
-      "close_date": "2026-12-17 18:18:12.982000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "DOGE/KRW",
-      "profit_pct": -0.59,
-      "close_date": "2026-12-17 18:33:28.841000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "AVAX/KRW",
-      "profit_pct": -0.02,
-      "close_date": "2026-12-17 18:17:01.219000",
-      "exit_reason": "exit_fusion_weak"
-    },
-    {
-      "pair": "DOT/KRW",
-      "profit_pct": -0.41,
-      "close_date": "2026-12-17 18:46:58.084000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "LINK/KRW",
-      "profit_pct": -0.29,
-      "close_date": "2026-12-17 18:28:02.484000",
-      "exit_reason": "exit_fusion_weak"
-    },
-    {
-      "pair": "ETH/KRW",
-      "profit_pct": -0.02,
-      "close_date": "2026-12-17 18:40:45.123000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "XRP/KRW",
-      "profit_pct": -0.47,
-      "close_date": "2026-12-17 18:44:25.940000",
-      "exit_reason": "stop_loss"
-    },
-    {
-      "pair": "BTC/KRW",
-      "profit_pct": -0.43,
-      "close_date": "2026-12-17 20:07:55.211000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "SOL/KRW",
-      "profit_pct": 0.26,
-      "close_date": "2026-12-17 20:27:36.452000",
+      "close_date": "2026-12-18 01:10:08.215000",
       "exit_reason": "trailing_stop_loss"
     },
     {
       "pair": "DOT/KRW",
-      "profit_pct": -0.27,
-      "close_date": "2026-12-17 20:16:54.681000",
+      "profit_pct": 0.03,
+      "close_date": "2026-12-18 00:50:39.149000",
       "exit_reason": "trailing_stop_loss"
     },
     {
-      "pair": "XRP/KRW",
-      "profit_pct": 0.58,
-      "close_date": "2026-12-17 20:19:04.673000",
-      "exit_reason": "roi"
+      "pair": "AVAX/KRW",
+      "profit_pct": -0.21,
+      "close_date": "2026-12-18 01:16:07.352000",
+      "exit_reason": "trailing_stop_loss"
     }
   ],
-  "total_profit_pct": 0.01,
-  "win_rate": 54.2,
-  "total_trades": 24,
-  "total_profit_krw": 156.0,
+  "total_profit_pct": -0.1,
+  "win_rate": 45.5,
+  "total_trades": 33,
+  "total_profit_krw": -1947.0,
   "best_trade_pct": 0.79,
-  "worst_trade_pct": -0.66,
-  "max_drawdown_krw": 1725.0,
+  "worst_trade_pct": -1.18,
+  "max_drawdown_krw": 3349.0,
   "strategy_state": {
     "available": true,
-    "heartbeat_at": "2026-12-17T20:51:01.697795+00:00",
-    "btc_close": 62392000.0,
-    "btc_hmm_state": "bear",
-    "btc_bearish_tfs": 1,
+    "heartbeat_at": "2026-12-18T01:31:44.438186+00:00",
+    "btc_close": 61471000.0,
+    "btc_hmm_state": "sideways",
+    "btc_bearish_tfs": 4,
     "btc_total_tfs": 5,
     "hmm_model_loaded": true,
-    "experiences_count": 24,
+    "experiences_count": 33,
     "cold_start": {
       "active": true,
       "threshold": 50,
@@ -199,392 +79,401 @@
       "orderbook_max_spread": 0.005
     },
     "fusion_distribution": {
-      "min": 0.3581,
-      "mean": 0.4391,
-      "max": 0.5294,
+      "min": 0.3634,
+      "mean": 0.475,
+      "max": 0.5623,
       "n": 10
     },
     "per_pair": [
       {
         "pair": "BTC/KRW",
-        "close": 62392000.0,
-        "fusion_prob": 0.5294,
-        "ta_score": 12.6,
-        "lgbm_prob": 0.6833,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
+        "close": 61471000.0,
+        "fusion_prob": 0.5623,
+        "ta_score": 26.4,
+        "lgbm_prob": 0.6367,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
         "breakout_signal": 0,
         "stage2": 0,
-        "rsi": 54.6,
-        "atr_ratio": 0.82
-      },
-      {
-        "pair": "SOL/KRW",
-        "close": 78300.0,
-        "fusion_prob": 0.5113,
-        "ta_score": 12.8,
-        "lgbm_prob": 0.6465,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
-        "breakout_signal": 0,
-        "stage2": 0,
-        "rsi": 47.8,
-        "atr_ratio": 0.83
+        "rsi": 54.7,
+        "atr_ratio": 1.05
       },
       {
         "pair": "DOGE/KRW",
-        "close": 63.8,
-        "fusion_prob": 0.4702,
-        "ta_score": 2.5,
-        "lgbm_prob": 0.601,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
+        "close": 62.8,
+        "fusion_prob": 0.5215,
+        "ta_score": 12.2,
+        "lgbm_prob": 0.6065,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
         "breakout_signal": 0,
         "stage2": 0,
-        "rsi": 37.8,
-        "atr_ratio": 0.78
+        "rsi": 52.9,
+        "atr_ratio": 0.98
       },
       {
         "pair": "ETH/KRW",
-        "close": 2014000.0,
-        "fusion_prob": 0.4489,
-        "ta_score": -13.0,
-        "lgbm_prob": 0.6171,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
-        "breakout_signal": 0,
-        "stage2": 0,
-        "rsi": 49.7,
-        "atr_ratio": 0.78
-      },
-      {
-        "pair": "AVAX/KRW",
-        "close": 8165.0,
-        "fusion_prob": 0.4355,
-        "ta_score": 2.3,
-        "lgbm_prob": 0.5254,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
-        "breakout_signal": 0,
-        "stage2": 0,
-        "rsi": 46.9,
-        "atr_ratio": 0.68
-      },
-      {
-        "pair": "LINK/KRW",
-        "close": 10310.0,
-        "fusion_prob": 0.4242,
-        "ta_score": -8.1,
-        "lgbm_prob": 0.5434,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
-        "breakout_signal": 0,
-        "stage2": 0,
-        "rsi": 47.2,
-        "atr_ratio": 0.7
-      },
-      {
-        "pair": "XRP/KRW",
-        "close": 1067.0,
-        "fusion_prob": 0.4074,
-        "ta_score": 20.0,
-        "lgbm_prob": 0.3896,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
-        "breakout_signal": 0,
-        "stage2": 1,
-        "rsi": 65.6,
-        "atr_ratio": 1.1
-      },
-      {
-        "pair": "ADA/KRW",
-        "close": 176.0,
-        "fusion_prob": 0.4055,
-        "ta_score": -12.1,
-        "lgbm_prob": 0.5174,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
+        "close": 1969000.0,
+        "fusion_prob": 0.517,
+        "ta_score": 23.5,
+        "lgbm_prob": 0.551,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
         "breakout_signal": 0,
         "stage2": 0,
         "rsi": 49.1,
-        "atr_ratio": 0.66
+        "atr_ratio": 0.99
+      },
+      {
+        "pair": "LINK/KRW",
+        "close": 10270.0,
+        "fusion_prob": 0.516,
+        "ta_score": 18.6,
+        "lgbm_prob": 0.5686,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
+        "breakout_signal": 0,
+        "stage2": 0,
+        "rsi": 58.1,
+        "atr_ratio": 1.04
+      },
+      {
+        "pair": "SOL/KRW",
+        "close": 76350.0,
+        "fusion_prob": 0.471,
+        "ta_score": 12.1,
+        "lgbm_prob": 0.5875,
+        "regime": "bear",
+        "hmm_confidence": 0.486,
+        "breakout_signal": 0,
+        "stage2": 0,
+        "rsi": 39.3,
+        "atr_ratio": 0.98
       },
       {
         "pair": "SHIB/KRW",
-        "close": 0.00443,
-        "fusion_prob": 0.4005,
-        "ta_score": 21.9,
-        "lgbm_prob": 0.3672,
-        "regime": "bear",
-        "hmm_confidence": 0.543,
+        "close": 0.00439,
+        "fusion_prob": 0.4638,
+        "ta_score": 8.5,
+        "lgbm_prob": 0.4949,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
         "breakout_signal": 0,
-        "stage2": 1,
+        "stage2": 0,
+        "rsi": 56.8,
+        "atr_ratio": 1.12
+      },
+      {
+        "pair": "AVAX/KRW",
+        "close": 8105.0,
+        "fusion_prob": 0.4619,
+        "ta_score": 5.4,
+        "lgbm_prob": 0.5039,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
+        "breakout_signal": 0,
+        "stage2": 0,
         "rsi": 53.8,
-        "atr_ratio": 0.82
+        "atr_ratio": 1.18
+      },
+      {
+        "pair": "XRP/KRW",
+        "close": 1046.0,
+        "fusion_prob": 0.4547,
+        "ta_score": -4.0,
+        "lgbm_prob": 0.5268,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
+        "breakout_signal": 0,
+        "stage2": 0,
+        "rsi": 51.8,
+        "atr_ratio": 0.91
+      },
+      {
+        "pair": "ADA/KRW",
+        "close": 177.0,
+        "fusion_prob": 0.4185,
+        "ta_score": 8.1,
+        "lgbm_prob": 0.3963,
+        "regime": "sideways",
+        "hmm_confidence": 0.494,
+        "breakout_signal": 0,
+        "stage2": 0,
+        "rsi": 62.1,
+        "atr_ratio": 1.17
       },
       {
         "pair": "DOT/KRW",
-        "close": 792.0,
-        "fusion_prob": 0.3581,
-        "ta_score": 7.9,
-        "lgbm_prob": 0.329,
+        "close": 791.0,
+        "fusion_prob": 0.3634,
+        "ta_score": 1.0,
+        "lgbm_prob": 0.3896,
         "regime": "bear",
-        "hmm_confidence": 0.543,
+        "hmm_confidence": 0.486,
         "breakout_signal": 0,
         "stage2": 1,
-        "rsi": 67.6,
-        "atr_ratio": 0.64
+        "rsi": 63.3,
+        "atr_ratio": 1.22
       }
     ],
     "recent_decisions": [
       {
-        "ts": "2026-12-17T19:50:23.229145+00:00",
+        "ts": "2026-12-18T00:28:49.145602+00:00",
         "kind": "blocked",
         "pair": "ADA/KRW",
         "reason": "orderbook",
-        "top_imb": -0.495,
-        "cum_imb": 0.098,
-        "spread": 0.00567
+        "top_imb": 0.597,
+        "cum_imb": 0.398,
+        "spread": 0.00573
       },
       {
-        "ts": "2026-12-17T19:50:24.370809+00:00",
+        "ts": "2026-12-18T00:28:53.208676+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.293,
+        "cum_imb": 0.349,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:00.069036+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.814,
+        "cum_imb": 0.41,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:03.598025+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.29,
+        "cum_imb": 0.319,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:09.144954+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.294,
+        "cum_imb": 0.318,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:14.344690+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.287,
+        "cum_imb": 0.318,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:18.518313+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.815,
+        "cum_imb": 0.379,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:24.436640+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.796,
+        "cum_imb": 0.381,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:28.885117+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.797,
+        "cum_imb": 0.381,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:34.479653+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.869,
+        "cum_imb": 0.381,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:38.568467+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.87,
+        "cum_imb": 0.381,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:44.177948+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.99,
+        "cum_imb": 0.4,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:48.820998+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.99,
+        "cum_imb": 0.4,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:53.232543+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.99,
+        "cum_imb": 0.402,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:29:58.804845+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 0.99,
+        "cum_imb": 0.4,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:30:09.673822+00:00",
+        "kind": "blocked",
+        "pair": "ADA/KRW",
+        "reason": "orderbook",
+        "top_imb": 1.0,
+        "cum_imb": 0.399,
+        "spread": 0.00573
+      },
+      {
+        "ts": "2026-12-18T00:35:23.597903+00:00",
         "kind": "passed",
-        "pair": "DOT/KRW",
+        "pair": "AVAX/KRW",
         "tag": "fusion_buy",
-        "rate": 788.3492024164183,
-        "fusion": 0.418,
-        "ta": 4.9,
+        "rate": 8109.306439100852,
+        "fusion": 0.502,
+        "ta": 16.0,
         "hmm": "sideways"
       },
       {
-        "ts": "2026-12-17T19:50:25.721159+00:00",
-        "kind": "passed",
+        "ts": "2026-12-18T00:35:40.748206+00:00",
+        "kind": "exit",
+        "pair": "DOT/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 788.0,
+        "pnl_pct": 0.13
+      },
+      {
+        "ts": "2026-12-18T00:36:34.909620+00:00",
+        "kind": "exit",
+        "pair": "XRP/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 1047.0,
+        "pnl_pct": 0.15
+      },
+      {
+        "ts": "2026-12-18T00:40:00.162189+00:00",
+        "kind": "exit",
+        "pair": "DOT/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 787.0,
+        "pnl_pct": 0.01
+      },
+      {
+        "ts": "2026-12-18T00:40:11.830078+00:00",
+        "kind": "exit",
+        "pair": "XRP/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 1046.0,
+        "pnl_pct": 0.06
+      },
+      {
+        "ts": "2026-12-18T00:45:08.096374+00:00",
+        "kind": "exit",
+        "pair": "DOT/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 787.0,
+        "pnl_pct": 0.01
+      },
+      {
+        "ts": "2026-12-18T00:45:14.037364+00:00",
+        "kind": "exit",
+        "pair": "DOT/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 787.0,
+        "pnl_pct": 0.01
+      },
+      {
+        "ts": "2026-12-18T00:45:20.342471+00:00",
+        "kind": "exit",
+        "pair": "DOT/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 787.0,
+        "pnl_pct": 0.01
+      },
+      {
+        "ts": "2026-12-18T00:45:24.247560+00:00",
+        "kind": "exit",
+        "pair": "DOT/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 787.0,
+        "pnl_pct": 0.01
+      },
+      {
+        "ts": "2026-12-18T00:45:29.063082+00:00",
+        "kind": "exit",
+        "pair": "DOT/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 788.0,
+        "pnl_pct": 0.13
+      },
+      {
+        "ts": "2026-12-18T01:07:03.913017+00:00",
+        "kind": "exit",
+        "pair": "AVAX/KRW",
+        "reason": "trailing_stop_loss",
+        "rate": 8120.0,
+        "pnl_pct": 0.13
+      },
+      {
+        "ts": "2026-12-18T01:07:54.457355+00:00",
+        "kind": "exit",
         "pair": "LINK/KRW",
-        "tag": "fusion_buy",
-        "rate": 10329.070456749876,
-        "fusion": 0.477,
-        "ta": 19.6,
-        "hmm": "sideways"
-      },
-      {
-        "ts": "2026-12-17T20:00:29.951312+00:00",
-        "kind": "passed",
-        "pair": "ETH/KRW",
-        "tag": "fusion_buy",
-        "rate": 2011687.3467947384,
-        "fusion": 0.512,
-        "ta": -3.4,
-        "hmm": "sideways"
-      },
-      {
-        "ts": "2026-12-17T20:00:31.290158+00:00",
-        "kind": "passed",
-        "pair": "XRP/KRW",
-        "tag": "fusion_buy",
-        "rate": 1054.7746014530298,
-        "fusion": 0.493,
-        "ta": 13.4,
-        "hmm": "sideways"
-      },
-      {
-        "ts": "2026-12-17T20:07:15.883307+00:00",
-        "kind": "exit",
-        "pair": "BTC/KRW",
         "reason": "trailing_stop_loss",
-        "rate": 61953000.0,
-        "pnl_pct": -0.33
+        "rate": 10260.0,
+        "pnl_pct": 0.21
       },
       {
-        "ts": "2026-12-17T20:12:41.061455+00:00",
+        "ts": "2026-12-18T01:10:08.915272+00:00",
         "kind": "exit",
-        "pair": "DOT/KRW",
+        "pair": "AVAX/KRW",
         "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
+        "rate": 8115.0,
+        "pnl_pct": 0.07
       },
       {
-        "ts": "2026-12-17T20:15:08.729469+00:00",
+        "ts": "2026-12-18T01:15:06.919864+00:00",
         "kind": "exit",
-        "pair": "DOT/KRW",
+        "pair": "AVAX/KRW",
         "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:14.472945+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:22.751902+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:25.230792+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:30.832719+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:34.896906+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:40.086069+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:45.504894+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:50.202157+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:15:55.808773+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:00.843182+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:05.191660+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:09.886852+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:15.209435+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:20.813049+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:25.192667+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:30.205004+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:35.528658+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:40.405649+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:16:45.211752+00:00",
-        "kind": "exit",
-        "pair": "DOT/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 787.0,
-        "pnl_pct": -0.17
-      },
-      {
-        "ts": "2026-12-17T20:17:44.542658+00:00",
-        "kind": "exit",
-        "pair": "XRP/KRW",
-        "reason": "roi",
-        "rate": 1062.0,
-        "pnl_pct": 0.69
-      },
-      {
-        "ts": "2026-12-17T20:21:36.105230+00:00",
-        "kind": "exit",
-        "pair": "SOL/KRW",
-        "reason": "roi",
-        "rate": 78600.0,
-        "pnl_pct": 0.55
-      },
-      {
-        "ts": "2026-12-17T20:26:01.801640+00:00",
-        "kind": "exit",
-        "pair": "SOL/KRW",
-        "reason": "trailing_stop_loss",
-        "rate": 78450.0,
-        "pnl_pct": 0.36
+        "rate": 8100.0,
+        "pnl_pct": -0.11
       }
     ]
   }
