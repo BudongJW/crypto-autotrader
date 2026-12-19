@@ -1,33 +1,8 @@
 {
-  "updated_at": "2026-12-18T23:13:52.656787+00:00",
+  "updated_at": "2026-12-19T01:44:29.150518+00:00",
   "mode": "dry_run",
   "open_trades": [],
-  "closed_trades_today": [
-    {
-      "pair": "XRP/KRW",
-      "profit_pct": -0.04,
-      "close_date": "2026-12-18 00:41:27.938000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "LINK/KRW",
-      "profit_pct": 0.11,
-      "close_date": "2026-12-18 01:10:08.215000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "DOT/KRW",
-      "profit_pct": 0.03,
-      "close_date": "2026-12-18 00:50:39.149000",
-      "exit_reason": "trailing_stop_loss"
-    },
-    {
-      "pair": "AVAX/KRW",
-      "profit_pct": -0.21,
-      "close_date": "2026-12-18 01:16:07.352000",
-      "exit_reason": "trailing_stop_loss"
-    }
-  ],
+  "closed_trades_today": [],
   "total_profit_pct": -0.1,
   "win_rate": 45.5,
   "total_trades": 33,
